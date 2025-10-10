@@ -1,0 +1,21 @@
+.split{
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 50vw;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+
+}
+
+.l{
+    left: 0;
+    background-image: url("bgg2.jpg");
+}
+
+.r{
+    right:0;
+    background-image: url("bgg1.jpg");
+}
